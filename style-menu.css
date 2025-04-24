@@ -1,0 +1,114 @@
+* {
+    text-decoration: none;
+    list-style: none;
+    color: rgb(0, 0, 0);
+}
+
+/* // */
+.logo-game-opisn {
+    display: flex;
+    text-align: center;
+}
+
+.recom-Anime {
+    font-size: 25px;
+    font-family: sans-serif;
+}
+
+.main {
+    width: 100vmax;
+    height: fit-content;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    grid-template-rows: repeat(2, 200px);
+    grid-auto-rows: 200px;
+    justify-content: space-around;
+    align-content: space-around;
+    justify-items: center;
+    gap: 5px;
+    margin: 0 auto;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.card a {
+    display: grid;
+    position: relative;
+    margin: 0 25px;
+    height: fit-content;
+}
+
+.card-name {
+    display: flex;
+    position: relative;
+    /* width: 350px; */
+}
+
+.image-card {
+    width: 350px;
+    border-radius: 15px;
+}
+
+.image-card-logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 25px;
+    flex-shrink: 0;
+}
+
+.name-card-reliz {
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0 auto;
+    padding: 0 auto;
+}
+
+/* // */
+.recom-reliz {
+    font-size: 25px;
+    font-family: sans-serif;
+}
+
+.top-game {
+    display: flex;
+    gap: 10px;
+    max-width: 140vh;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+    align-content: space-around;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.card-reliz {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    margin: 0 25px;
+}
+
+.card-reliz img {
+    border-radius: 10px;
+    border: 2px solid rgba(0, 0, 0, 0.215);
+    width: 110px;
+    height: 110px;
+}
+
+
+/* footer */
+.footer {
+    display: flex;
+}
+
+.footer .opisn .logo-opisn {
+    width: 250px;
+    height: 50px;
+}
+
+.footer .text-opisn {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align: left;
+}

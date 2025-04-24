@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Genshin Banner</title>
+  <style>
+    body {
+      background-color: #0d1b2a;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .banner {
+      width: 420px;
+      border-radius: 16px;
+      overflow: hidden;
+      background-color: #152533;
+      color: white;
+      font-size: 14px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    .banner img.preview {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .content {
+      display: flex;
+      align-items: center;
+      padding: 12px;
+    }
+
+    .avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-right: 12px;
+      flex-shrink: 0;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .text-block {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .text-block .title {
+      font-weight: bold;
+      color: #ffffff;
+    }
+
+    .text-block .desc {
+      color: #cccccc;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="banner">
+    <img class="preview" src="banner.jpg" alt="Genshin Banner Image" />
+    <div class="content">
+      <div class="avatar">
+        <img src="mihoyo-icon.png" alt="miHoYo Icon" />
+      </div>
+      <div class="text-block">
+        <div class="title">Удар <strong>Genshin</strong></div>
+        <div class="desc">Играйте в Genshin Impact на своём ПК</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
