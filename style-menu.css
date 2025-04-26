@@ -1,3 +1,5 @@
+@import url(./root.css);
+
 * {
     text-decoration: none;
     list-style: none;
@@ -5,6 +7,13 @@
 }
 
 /* // */
+
+.main{
+    display: flex;
+    width: 1200px;
+    overflow: scroll;
+}
+
 .logo-game-opisn {
     display: flex;
     text-align: center;
@@ -13,22 +22,6 @@
 .recom-Anime {
     font-size: 25px;
     font-family: sans-serif;
-}
-
-.main {
-    width: 100vmax;
-    height: fit-content;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
-    grid-template-rows: repeat(2, 200px);
-    grid-auto-rows: 200px;
-    justify-content: space-around;
-    align-content: space-around;
-    justify-items: center;
-    gap: 5px;
-    margin: 0 auto;
-    margin-top: 20px;
-    align-items: center;
 }
 
 .card a {
@@ -57,8 +50,8 @@
 }
 
 .name-card-reliz {
-    font-size: 20px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: var(--font-family-name-all-card);
+    font-family: var(--font-family-name-all-card);
     margin: 0 auto;
     padding: 0 auto;
 }
@@ -71,14 +64,8 @@
 
 .top-game {
     display: flex;
-    gap: 10px;
-    max-width: 140vh;
-    justify-content: center;
-    margin-top: 30px;
-    flex-wrap: wrap;
-    align-content: space-around;
-    align-items: center;
-    padding: 0 20px;
+    overflow: scroll;
+    width: 1200px;
 }
 
 .card-reliz {
@@ -102,6 +89,11 @@
     display: flex;
 }
 
+.icon{
+    display: flex;
+    gap: 100px; 
+}
+
 .footer .opisn .logo-opisn {
     width: 250px;
     height: 50px;
@@ -111,4 +103,18 @@
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 20px;
     text-align: left;
+
+
+}
+
+@media (max-width: 321px){
+    .footer .opisn .logo-opisn {
+        width: 180px;
+        height: 40px;
+    }
+    .footer .text-opisn {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 16px;
+        text-align: left;
+    }
 }
