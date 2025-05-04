@@ -1,11 +1,29 @@
-:root{
+:root {
+    
     --color-name-card: rgb(37, 37, 37);
-    --color-opisn-game: rgb(59, 56, 56);
-    --font-family: sans-serif;
-    --font-size-name-card-game: 22px;
-    --font-family-opisn-card-game: 20px;
-    --font-family-name-all-card: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    --font-size-name-all-card: 30px;
+    --color-opisn-card: rgb(59, 56, 56);
+    --color-name-all-card: #1f4e5a;
+    
+    --font-family-name-all-card: 'geomanistregular', sans-serif;
+    --font-family: 'geomanistregular', sans-serif;
+    
+    --font-size-name-all-card: 18px;
+    --font-size-name-card-game: 14px;
+    --font-size-opisn-card-game: 12px;
+    
+    --font-size-name-card-prog: 14px;
+    --font-size-opisn-card-prog: 12px;
+    
+    --font-size-name-card-menu: 14px;
+    --font-size-opisn-card-menu: 12px;
+    
+    --font-size-name-card-reliz: 14px;
+    --font-size-opisn-card-reliz: 12px;
+    
     --color-name-all-card: rgb(35, 35, 36);
     --color-name-popular: black;
+    
+    --card-hover: #cacacac7;
+
+    --bgcolor-footer: #1f4e5a;
 }
