@@ -5,12 +5,13 @@
     padding: 0;
     text-decoration: none;
     list-style: none;
+    font-family: var(--font-family);
 }
 
 .game-card {
     display: flex;
-    overflow: scroll;
-    margin: 0 10px;
+    overflow: auto;
+    margin: 20px 10px;
 }
 
 .name-all-card {
@@ -41,7 +42,7 @@
 
 .recipts {
     display: flex;
-    overflow: scroll;
+    overflow: auto;
     width: auto;
     height: 220px;
     margin: 20px 20px 20px 20px;
@@ -71,7 +72,7 @@
 .popular {
     display: flex;
     text-align: center;
-    overflow: scroll;
+    overflow: auto;
     margin: 20px 20px 20px 20px;
 }
 
@@ -111,6 +112,90 @@ header .header {
     justify-content: space-around;
 }
 
+/* footer */
+.footer {
+    display: flex;
+    text-align: left;
+    height: 350px;
+    background-color: #1f4e5a;
+    color: #fff;
+    padding: 50px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-center div {
+    margin-right: 10px;
+}
+
+.logo-footer {
+    width: 24px;
+    height: 24px;
+    margin: 0 10px;
+}
+
+.ison a {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer .text-opisn {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: var(--font-family-name-all-card);
+    text-align: left;
+    width: 350px;
+    margin: 10px 20px 10px 10px;
+    color: #8a8a8a;
+}
+
+footer div>p {
+    color: #7f949a;
+    font-family: geomanistmedium, sans-serif;
+    font-size: 14px;
+    font-weight: inherit;
+    padding-bottom: 10px;
+    text-transform: uppercase;
+    line-height: 1.4;
+    letter-spacing: 1.5px;
+    word-spacing: normal;
+    text-shadow: 2px 2px 10px black;
+}
+
+.li {
+    margin-bottom: 6px;
+}
+
+.li>a {
+    color: #8a8a8a;
+}
+
+.li>a:hover {
+    color: #cdcccc;
+}
+
+@media (max-width: 769px) {
+    .footer {
+        display: grid;
+        text-align: left;
+        background-color: #1f4e5a;
+        color: #fff;
+        height: 100%;
+    }
+
+    .footer .text-opisn {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: var(--font-family-name-all-card);
+        text-align: center;
+        width: 100%;
+        margin: 10px 20px 10px 10px;
+        color: #8a8a8a;
+    }
+
+    .footer-center div {
+        margin-bottom: 10px;
+    }
+}
 
 /* button */
 .program a img {
@@ -170,7 +255,7 @@ header .header {
 /* main */
 .main-maket {
     display: flex;
-    overflow: scroll;
+    overflow: auto;
     /* max-width: 99vw; */
     position: relative;
     height: 550px;
@@ -199,7 +284,7 @@ header .header {
 
     .main-maket {
         display: flex;
-        overflow: scroll;
+        overflow: auto;
         position: relative;
         height: 260px;
         width: 355px;
@@ -256,14 +341,14 @@ header .header {
     /* main */
     .main {
         display: flex;
-        overflow: scroll;
+        overflow: auto;
         align-items: flex-start;
         margin: 0 auto;
     }
 
     .main-maket {
         display: flex;
-        overflow: scroll;
+        overflow: auto;
         position: relative;
         height: 260px;
         width: 320px;
@@ -315,7 +400,7 @@ header .header {
     .popular {
         display: flex;
         text-align: center;
-        overflow: scroll;
+        overflow: auto;
         margin: 10px;
         width: auto;
         height: 230px;
@@ -323,7 +408,7 @@ header .header {
 
     .recipts {
         display: flex;
-        overflow: scroll;
+        overflow: auto;
         width: auto;
         height: 220px;
         margin: 15px;
@@ -355,7 +440,7 @@ header .header {
     .popular {
         display: flex;
         text-align: center;
-        overflow: scroll;
+        overflow: auto;
         margin: 10px;
         width: auto;
         height: 230px;
@@ -363,7 +448,7 @@ header .header {
 
     .recipts {
         display: flex;
-        overflow: scroll;
+        overflow: auto;
         width: auto;
         height: 220px;
         margin: 15px;

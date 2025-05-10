@@ -18,7 +18,7 @@
 
 .main {
     display: flex;
-    overflow: scroll;
+    overflow: auto;
     margin: 0 10px;
 }
 
@@ -63,13 +63,13 @@
 
 .section-item {
     display: flex;
-    overflow: scroll;
+    overflow: auto;
     margin: 0 10px;
 }
 
 .emulator-card {
     display: flex;
-    overflow: scroll;
+    overflow: auto;
     margin: 0 10px;
 }
 
@@ -108,7 +108,7 @@
 /* ////// */
 .section-reliz {
     display: flex;
-    overflow: scroll;
+    overflow: auto;
     margin: 0 10px;
 }
 
@@ -129,7 +129,7 @@
     background-color: var(--card-hover);
 }
 
-.card-reliz{
+.card-reliz {
     width: 100px;
     margin: 0 10px 10px 0;
     text-align: center;
@@ -145,7 +145,7 @@
 
 .section-code {
     display: flex;
-    overflow: scroll;
+    overflow: auto;
     margin: 0 10px;
 }
 
@@ -188,7 +188,7 @@
 
 .top-game {
     display: flex;
-    overflow: scroll;
+    overflow: auto;
     width: 1200px;
 }
 
@@ -255,9 +255,9 @@
     margin: 0 4px 0 0;
 }
 
-.new-reliz{
+.new-reliz {
     display: flex;
-    overflow: scroll;
+    overflow: auto;
 }
 
 /* footer */
@@ -280,6 +280,12 @@
     width: 24px;
     height: 24px;
     margin: 0 10px;
+}
+
+.ison a {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
 }
 
 .footer .text-opisn {
@@ -396,13 +402,26 @@ header .header {
         width: 39px;
         height: 39px;
     }
+
+    .footer {
+        display: grid;
+        text-align: left;
+        width: 310px;
+        margin: 0;
+        padding: 10px;
+        background-color: #1f4e5a;
+        color: #fff;
+        height: 100%;
+        align-items: center;
+        justify-items: center;
+    }
 }
 
 /* main */
 .main-maket {
     display: flex;
-    overflow: scroll;
-    margin: 0 10px;
+    overflow: auto;
+    margin: 20px 10px;
 }
 
 .main-maket img {
@@ -420,7 +439,7 @@ header .header {
 
     .main-maket {
         display: flex;
-        overflow: scroll;
+        overflow: auto;
         position: relative;
         height: 260px;
         width: 355px;
@@ -475,14 +494,14 @@ header .header {
     /* main */
     .main {
         display: flex;
-        overflow: scroll;
+        overflow: auto;
         align-items: flex-start;
         margin: 0 auto;
     }
 
     .main-maket {
         display: flex;
-        overflow: scroll;
+        overflow: auto;
         position: relative;
         height: 260px;
         width: 320px;

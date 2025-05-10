@@ -3,6 +3,7 @@
     text-decoration: none;
     list-style: none;
     font-family: sans-serif;
+    color: black;
 }
 
 
@@ -72,7 +73,7 @@ header .header {
 
 .image div {
     display: flex;
-    overflow: scroll;
+    overflow: auto;
     max-width: 1000px;
     gap: 10px;
     margin: 20px;
@@ -145,17 +146,64 @@ header .header {
     font-size: 100px;
 }
 
+.graphic {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.graph {
+    width: 500px;
+}
+
+.graph-1,
+.graph-2,
+.graph-3,
+.graph-4,
+.graph-5 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
 .graph-color-1 {
-    background: #00a2ff;
-    width: 4px;
-    height: 83.2%;
+    width: 81.65%;
+    height: 15px;
+    background: #00aad5;
+    border-radius: 0 10px 10px 0;
 }
 
 .graph-color-2 {
-    width: 81.62%;
+    width: 4.48%;
+    height: 10px;
     background: #00aad5;
-    border: 3px solid #00aad5;
-    border-width: 81.62%;
+    border-radius: 0 10px 10px 0;
+}
+
+.graph-color-3 {
+    width: 3.50%;
+    height: 10px;
+    background: #00aad5;
+    border-radius: 0 10px 10px 0;
+}
+
+.graph-color-4 {
+    width: 1.78%;
+    height: 10px;
+    background: #00aad5;
+    border-radius: 0 10px 10px 0;
+}
+
+.graph-color-5 {
+    width: 8.59%;
+    height: 10px;
+    background: #00aad5;
+    border-radius: 0 10px 10px 0;
+}
+
+.png {
+    width: 20px;
+    height: 20px;
 }
 
 .border-right {
@@ -202,6 +250,42 @@ header .header {
     color: rgb(0, 76, 255);
 }
 
+.maket {
+    display: flex;
+    text-align: center;
+    overflow: auto;
+    margin: 20px 20px 20px 20px;
+}
+
+.card-popular {
+    margin: 0 14px 10px 0;
+    transition: 0.4s;
+}
+
+.card-popular:hover {
+    border-radius: 10px;
+    background-color: #cacacac7;
+}
+
+.card-popular a img {
+    margin: 0 8px;
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+}
+
+.opisn-card-popular {
+    color: var(--color-opisn-card);
+    font-family: var(--font-family);
+    font-size: var(--font-size-opisn-card-game);
+}
+
+.name-card-popular {
+    color: var(--color-name-card);
+    font-family: var(--font-family-name-card-game);
+    font-size: var(--font-size-name-card-game);
+}
+
 .footer {
     display: flex;
     justify-content: center;
@@ -232,7 +316,7 @@ header .header {
 
     .image {
         display: flex;
-        overflow: scroll;
+        overflow: auto;
         max-width: 1000px;
         gap: 10px;
         margin: 14px;
@@ -245,5 +329,33 @@ header .header {
         align-items: center;
         text-align: center;
         justify-content: space-around;
+    }
+}
+
+@media (max-width: 321px) {
+    .desc h3 {
+        font-family: sans-serif;
+        font-size: 14px;
+        width: 320px;
+    }
+
+    .graph {
+        width: 315px;
+    }
+
+    .graphic {
+        display: flex;
+        align-items: center;
+        /* gap: 10px; */
+        align-content: center;
+        flex-wrap: wrap;
+        flex-direction: row;
+    }
+
+    .graph-color-1 {
+        width: 83%;
+        height: 10px;
+        background: #00aad5;
+        border-radius: 0 10px 10px 0;
     }
 }
